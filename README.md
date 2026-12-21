@@ -42,6 +42,7 @@ Enhance your sales &amp; marketing strategy with project management and mind map
 - [Migrating Magento to Shopify with Matrixify](https://mindmapai.app/mind-map/migrating-magento-to-shopify-with-matrixify-29f8f338)
 - [Mobile Shopping: Shopify Tips for 2024](https://mindmapai.app/mind-map/mobile-shopping-shopify-tips-for-2024-9f629bce)
 - [Popular Shopify Themes & Templates in 2024](https://mindmapai.app/mind-map/popular-shopify-themes-templates-in-2024-3ded91db)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [SEO for Shopify](https://mindmapai.app/mind-map/seo-for-shopify-b897e2bc)
 - [SEO for Startup Founders](https://mindmapai.app/mind-map/seo-for-startup-founders-274a15e8)
 - [Sales Force Automation (SFA) Data & Reporting](https://mindmapai.app/mind-map/sales-force-automation-sfa-data-reporting-26d7ceb0)
